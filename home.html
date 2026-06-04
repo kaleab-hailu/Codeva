@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav {
+        background-color: #0f172a;
+        padding: 20px 60px;
+      }
+      nav ul {
+        display: flex;
+        justify-content: end;
+        list-style-type: none;
+        gap: 30px;
+      }
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+      }
+
+      nav ul li a:hover {
+        color: #38bdf8;
+        text-decoration: underline;
+        transition: 1s;
+      }
+
+      .hero {
+        display: flex;
+        text-align: left;
+        padding: 50px 20px;
+        background-color: #19108f;
+        border-color: aqua;
+        border-radius: solid 35px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        gap: 10px;
+      }
+
+      .hero-text {
+        width: 65%;
+        padding: 50px 20px;
+        border: black solid 5px;
+      }
+
+      .hero-image {
+        width: 35%;
+        border: red solid 10px;
+      }
+
+      .features {
+        height: 140px;
+        border: solid 5px black;
+        padding: 10px 10px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .card {
+        border: solid 5px black;
+        padding: 10px 10px;
+        text-align: center;
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Manage your work smarter with AI</h1>
+        <br /><br />
+        <p>
+          FlowSync helps teams organize tasks, automate workflows, and
+          collaborate faster.
+        </p>
+        <br /><br />
+        <button>Get Started</button>
+        <button>Register</button>
+      </div>
+      <div class="hero-image">HERE IS AND IMAGE</div>
+    </div>
+    <div class="features">
+      <div class="card" id="performance">Fast Performance</div>
+      <div class="card" id="automation">AI Automation</div>
+      <div class="card" id="Cloud">Cloud Sync</div>
+    </div>
+
+    <div class="dashboard"></div>
+
+    <div class="Pricing">
+      <div class="Pcard" id="basic">Basic Plan - $9.99/month</div>
+      <div class="Pcard" id="pro">Pro Plan - $19.99/month</div>
+      <div class="Pcard" id="enterprise">Enterprise Plan - Contact Us</div>
+    </div>
+
+    <footer>
+      <p>&copy; 2024 FlowSync. All rights reserved.</p>
+      <div class="social">
+        <a href="https://facebook.com/flowsync">Facebook</a>
+        <a href="https://twitter.com/flowsync">Twitter</a>
+        <a href="https://linkedin.com/company/flowsync">LinkedIn</a>
+      </div>
+    </footer>
+  </body>
+</html>

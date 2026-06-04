@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+      <body>
+    <!-- NAVBAR -->
+    <nav>
+      <a href="#" class="logo">Nexus</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <button
+        class="nav-btn"
+        onclick="
+          document
+            .getElementById('features')
+            .scrollIntoView({ behavior: 'smooth' })
+        "
+      >
+        Get Started
+      </button>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <h1>Build great websites<br /><span>faster than ever</span></h1>
+      <p>
+        Nexus helps developers and designers create modern, responsive websites
+        with less effort and more confidence.
+      </p>
+      <div class="hero-btns">
+        <a href="#features" class="btn-primary">See Features</a>
+        <a href="#about" class="btn-outline">Learn More</a>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="section-heading">
+        <h2>Why choose Nexus?</h2>
+        <p>Everything you need to ship your next project.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Fast by default</h3>
+          <p>
+            Optimized out of the box so your site loads quickly on any device or
+            connection.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3>Fully responsive</h3>
+          <p>
+            Layouts that adapt beautifully from mobile to tablet to desktop
+            without extra work.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>Easy to customize</h3>
+          <p>
+            Simple CSS variables let you change colors, fonts, and spacing in
+            one place.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔒</div>
+          <h3>Secure hosting</h3>
+          <p>
+            HTTPS everywhere, automatic backups, and zero-config SSL
+            certificates included.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>Built-in analytics</h3>
+          <p>
+            See who's visiting your site, where they come from, and what they're
+            clicking on.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Team friendly</h3>
+          <p>
+            Invite teammates, assign roles, and collaborate in real time without
+            conflicts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-inner">
+        <h2>About Nexus</h2>
+        <p>
+          Nexus was built by developers who were tired of overly complicated
+          tooling. We believe building for the web should feel enjoyable, not
+          exhausting. Whether you're a student working on your first project or
+          a professional shipping client work — Nexus gives you a clean, solid
+          foundation to start from.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <a href="#" class="logo">Nexus</a>
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+      <p>© 2026 Nexus. All rights reserved.</p>
+    </footer>
+</body>
+</html>
