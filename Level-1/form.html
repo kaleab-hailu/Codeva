@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+    <hr />
+    <fieldset>
+      <legend>Personal Information</legend>
+      <table cellpadding="5">
+        <tr>
+          <td><label for="fullName">Full Name:</label></td>
+          <td><input type="text" id="fullName" name="fullName" /></td>
+          <td><label for="dateofBirth">Date of Birth:</label></td>
+          <td>
+            <input type="date" id="dateofBirth" name="dateofBirth" required />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" id="email" name="email" required /></td>
+          <td><label for="phoneNumber">Phone:</label></td>
+          <td>
+            <input type="tel" id="phoneNumber" name="phoneNumber" required />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="password">Password:</label></td>
+          <td>
+            <input type="password" id="password" name="password" required />
+          </td>
+          <td>
+            <label type="number" for="age" readonly editable="false"
+              >Age:</label
+            >
+          </td>
+          <td><input type="number" id="age" name="age" required /></td>
+        </tr>
+        <tr>
+          <td><label for="gender" id="gender">Gender:</label></td>
+          <td>
+            <input type="radio" id="male" name="gender" value="male" required />
+            <label for="male">Male</label>
+            <input
+              type="radio"
+              id="female"
+              name="gender"
+              value="female"
+              required
+            />
+            <label for="female">Female</label>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <fieldset>
+      <legend id="courses">Courses</legend>
+      <p>Courses Interested:</p>
+      <input
+        type="checkbox"
+        id="course1"
+        name="courses"
+        value="Computer Science"
+      />
+      <label for="course1">Computer Science</label>
+      <input
+        type="checkbox"
+        id="course2"
+        name="courses"
+        value="Information Science"
+      />
+      <label for="course2">Information Science</label>
+      <input
+        type="checkbox"
+        id="course3"
+        name="courses"
+        value="Software Engineering"
+      />
+      <label for="course3">Software Engineering</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Other Information</legend>
+      <table>
+        <tr>
+          <td><label for="favoriteColor">Favorite Color</label></td>
+          <td>
+            <input type="color" id="favoriteColor" name="favoriteColor" />
+          </td>
+          <td><label for="expectedMarks">Expected Marks</label></td>
+          <td>
+            <input
+              type="range"
+              id="expectedMarks"
+              name="expectedMarks"
+              min="0"
+              max="100"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="url" placeholder="https://example.com">URL</label>
+          </td>
+          <td><input type="url" id="url" name="url" placeholder="URL." /></td>
+          <td><label for="photo">Upload Photo</label></td>
+          <td>
+            <input type="file" id="photo" name="photo" accept="image/*" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="searchedtext">Search Something</label>
+          </td>
+          <td><input type="text" id="searchedtext" name="searchedtext" /></td>
+          <td><label for="address">Address</label></td>
+          <td>
+            <input type="text" id="address" name="address" />
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+    <br />
+    <input id="register" type="submit" value="Register" />
+    <a href="ex5.html"><input type="button" value="Reset" /></a><br /><br />
+    <a href="audiovideo.html"
+      ><input type="button" value="Link to audio and Video"
+    /></a>
+
+    <hr />
+    <fieldset>
+      <legend></legend>
+      <p id="output"></p>
+    </fieldset>
+    <script src="registration.js"></script>
+  </body>
+</html>
